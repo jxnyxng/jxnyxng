@@ -1,13 +1,20 @@
 <div align="center">
-<!-- <img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=60&section=header&text=Hello!%20👋%20I'm%20JunYong&fontSize=30&animation=twinkling&fontColor=F8F1E5" width="100%" alt="Hello! I'm Junyong" /> -->
-<div align="center">
-<a href="https://jxnyxng.github.io/blogit/"> <img src="./blogit.svg" alt="Blogit" width="6%"/> </a>
-</div>
+  <a href="https://jxnyxng.github.io/blogit/">
+    <img src="./blogit.svg" alt="Blogit" width="80" />
+  </a>
 
-### 🛠 Skills
+  <h3>🛠 Skills</h3>
 
-| Languages | Backend & DB | Infra & Tools |
-| :---: | :---: | :---: |
-| <img src="https://go-skill-icons.vercel.app/api/icons?i=java,python" alt="Languages" /> | <img src="https://go-skill-icons.vercel.app/api/icons?i=spring,mysql" alt="Backend" /> | <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,aws,git,github" alt="Infra" /> |
-
+  <table>
+    <tr>
+      <th align="center">Languages</th>
+      <th align="center">Backend & DB</th>
+      <th align="center">Infra & Tools</th>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://skillicons.dev/icons?i=java,python" alt="Languages" /></td>
+      <td align="center"><img src="https://skillicons.dev/icons?i=spring,mysql" alt="Backend" /></td>
+      <td align="center"><img src="https://skillicons.dev/icons?i=docker,aws,git,github" alt="Infra" /></td>
+    </tr>
+  </table>
 </div>
